@@ -209,30 +209,6 @@
  },
  {
   "page": "/about/team/",
-  "idx": 5,
-  "src": "/images/opt/team/aidan-v2.w660.8dcdb202.webp",
-  "orig": "/images/opt/team/aidan-v2.w660.8dcdb202.webp",
-  "nw": 417,
-  "nh": 417,
-  "par": "ff-card__photo",
-  "cls": "",
-  "w": {
-   "1440x900": 350,
-   "1024x768": 307,
-   "900x900": 266,
-   "768x1024": 222,
-   "390x844": 352
-  },
-  "t": {
-   "1440x900": 2530,
-   "1024x768": 2460,
-   "900x900": 2424,
-   "768x1024": 2333,
-   "390x844": 3656
-  }
- },
- {
-  "page": "/about/team/",
   "idx": 6,
   "src": "/images/opt/team/sanjay.w484.0940c2d9.webp",
   "orig": "/images/opt/team/sanjay.w484.0940c2d9.webp",
@@ -6005,6 +5981,30 @@
    "900x900": 2350,
    "768x1024": 3100,
    "390x844": 5300
+  }
+ },
+ {
+  "page": "/about/team/",
+  "idx": 20,
+  "src": "/images/team/devaj-krishnakumar.png",
+  "orig": "/images/team/devaj-krishnakumar.png",
+  "nw": 800,
+  "nh": 800,
+  "par": "expert-photo",
+  "cls": "",
+  "w": {
+   "1440x900": 350,
+   "1024x768": 307,
+   "900x900": 266,
+   "768x1024": 222,
+   "390x844": 352
+  },
+  "t": {
+   "1440x900": 2200,
+   "1024x768": 2100,
+   "900x900": 2000,
+   "768x1024": 1900,
+   "390x844": 3200
   }
  }
 ]

@@ -1097,20 +1097,6 @@
    }
   ]
  },
- "/images/team/aidan-v2.webp": {
-  "nw": 660,
-  "nh": 660,
-  "v": [
-   {
-    "w": 480,
-    "src": "/images/opt/team/aidan-v2.w480.eea61f9f.webp"
-   },
-   {
-    "w": 660,
-    "src": "/images/opt/team/aidan-v2.w660.8dcdb202.webp"
-   }
-  ]
- },
  "/images/team/alexander-dauche.jpg": {
   "nw": 896,
   "nh": 1088,
@@ -1140,6 +1126,20 @@
    {
     "w": 535,
     "src": "/images/opt/team/andy-v2.w535.eba0222a.webp"
+   }
+  ]
+ },
+ "/images/team/devaj-krishnakumar.png": {
+  "nw": 800,
+  "nh": 800,
+  "v": [
+   {
+    "w": 480,
+    "src": "/images/opt/team/devaj-krishnakumar.w480.ebbd6006.webp"
+   },
+   {
+    "w": 800,
+    "src": "/images/opt/team/devaj-krishnakumar.w800.6e869707.webp"
    }
   ]
  },
