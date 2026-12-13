@@ -277,6 +277,15 @@ for (const file of pages.sort()) {
   // Re-sync pages that already carry the lazy gtag snippet with the current GATAG (e.g. new config IDs).
   html = html.replace(/<script>window\.dataLayer=window\.dataLayer\|\|\[\];function gtag\(\)[^<]*<\/script>\s*<script>\(function\(\)\{var u='https:\/\/www\.googletagmanager[^<]*<\/script>/, () => GATAG);
 
+  // Every page needs the Google tag (GA4 + Google Ads conversions). Page rewrites have dropped it
+  // before, which left the Ads conversion tags inactive; add it back wherever it is missing.
+  if (!html.includes('googletagmanager.com/gtag/js') && html.includes('</head>')) {
+    // Same spot as the tagged pages: right after the icon links (the CSS block is inserted before it below).
+    html = /<link rel="apple-touch-icon"[^>]*>/.test(html)
+      ? html.replace(/(<link rel="apple-touch-icon"[^>]*>)/, (m) => m + '\n' + GATAG)
+      : html.replace('</head>', () => GATAG + '\n</head>');
+  }
+
   html = html.replace(/<script src="\/site\.js" defer><\/script>|<script defer src="\/site\.js"><\/script>/g, `<script src="${jsSite}" defer></script>`);
   html = html.replace(/<script defer data-domain="([^"]+)" src="\/js\/script\.js"><\/script>/g, `<script defer data-domain="$1" src="${jsScript}"></script>`);
   html = html.replace(/<script defer src="\/js\/ff-map\.js"><\/script>/g, `<script defer src="${jsMap}"></script>`);
