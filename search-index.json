@@ -20,6 +20,11 @@
     "description": "Get in touch with Flash Forward Foundation about our work, partnerships, or ways to get involved."
   },
   {
+    "url": "/donate/gift/",
+    "title": "Give in Someone's Honor",
+    "description": "Give to Flash Forward Foundation in honor or memory of someone, or in lieu of gifts. A student-led 501(c)(3), EIN 39-3605570, supporting solar study lights."
+  },
+  {
     "url": "/donate/",
     "title": "How to Donate",
     "description": "Donate on this page to Flash Forward Foundation, a student-led 501(c)(3). Gifts support solar study lights so students can study after dark."
@@ -260,6 +265,11 @@
     "description": "Flash Forward study lights support Malaika’s education work in Kalebuka, DR Congo. This page is that delivery note."
   },
   {
+    "url": "/news/poverty-in-haiti-after-dark/",
+    "title": "Poverty in Haiti After Dark: Students Without Electricity",
+    "description": "In much of rural Haiti the sun is down by 6 p.m. For a student without electricity at home, homework waits for morning. Students in Dumas describe it in their own words."
+  },
+  {
     "url": "/news/program-record/",
     "title": "Study Lights Delivered with Partners",
     "description": "Flash Forward Foundation’s public delivery record: solar study lights delivered with partners in Haiti, India, and the DR Congo."
@@ -271,7 +281,7 @@
   },
   {
     "url": "/news/why-study-lights/",
-    "title": "Why a Solar Study Light for Students",
+    "title": "What Is Energy Poverty? Why Students Need Light",
     "description": "Why Flash Forward Foundation focuses on a solar study light: when electricity is unreliable, students need light to study after dark."
   },
   {

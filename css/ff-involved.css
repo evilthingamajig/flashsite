@@ -138,3 +138,22 @@
 .ffi-leadership-roles .ffr-intro { max-width: 780px; }
 
 .ffi-sponsor-photo { position: static; display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; border-radius: 12px; margin-bottom: 24px; }
+
+/* Closing band with a primary button and a secondary text link. */
+.ffi-band .ffi-actions { margin-top: 0; flex-shrink: 0; }
+.ffi-band .ffi-link { color: #fff; }
+@media (max-width: 767px) {
+  .ffi-band .ffi-actions { margin-top: 28px; }
+  .ffi-band .ffi-actions .ffi-button { margin-top: 0; }
+}
+
+/* Gift page: form beside the introduction, plain lists for sample wording. */
+.ffi-gift-top .ffi-split { align-items: start; }
+.ffi-gift-form { display: grid; justify-items: center; gap: 16px; }
+.ffi-gift-form #givebutter-embed { width: 100%; max-width: 440px; min-height: 720px; }
+.ffi-gift-form p { font-size: 16px; color: #526459; text-align: center; max-width: 440px; }
+.ffi-gift-block + .ffi-gift-block { margin-top: 72px; }
+.ffi-gift-top .ffi-gift-block { margin-top: 48px; }
+.ff-page-involved #main .ffi-gift-list { list-style: disc; padding-left: 22px !important; margin: 0 0 24px; }
+.ffi-gift-list li { margin-bottom: 14px; }
+.ffi-gift-list li:last-child { margin-bottom: 0; }
