@@ -1458,5 +1458,19 @@
     "src": "/images/opt/students/studying-after-dark.w1250.e992bb8e.webp"
    }
   ]
+ },
+ "/images/team/john-macca.png": {
+  "nw": 800,
+  "nh": 800,
+  "v": [
+   {
+    "w": 480,
+    "src": "/images/opt/team/john-macca.w480.d05bddd6.webp"
+   },
+   {
+    "w": 800,
+    "src": "/images/opt/team/john-macca.w800.3b2d417a.webp"
+   }
+  ]
  }
 }
